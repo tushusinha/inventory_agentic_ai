@@ -1,0 +1,26 @@
+{
+  "Organic Milk 1L": {
+    "stock": 48,
+    "max_stock": 100
+  },
+  "Whole Wheat Bread": {
+    "stock": 38,
+    "max_stock": 50
+  },
+  "Free-range Eggs 12-pack": {
+    "stock": 74,
+    "max_stock": 30
+  },
+  "Greek Yogurt 500g": {
+    "stock": 20,
+    "max_stock": 20
+  },
+  "Almond Butter 250g": {
+    "stock": 12,
+    "max_stock": 10
+  },
+  "Spinach 250g": {
+    "stock": 10,
+    "max_stock": 15
+  }
+}

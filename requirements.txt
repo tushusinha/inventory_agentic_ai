@@ -1,0 +1,20 @@
+# OpenAI Python SDK 1.x+
+openai>=1.0.0
+
+# Forecasting
+prophet
+
+# Data handling
+pandas
+
+# Scheduler
+schedule
+
+# Environment variables
+python-dotenv
+
+# Dashboard
+streamlit
+
+# Optional for plotting (Prophet may try to use it)
+plotly

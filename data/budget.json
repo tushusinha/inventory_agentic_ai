@@ -1,0 +1,12 @@
+{
+  "total_budget": 100,
+  "used_budget": 100.0,
+  "prices": {
+    "Organic Milk 1L": 1.5,
+    "Whole Wheat Bread": 1.0,
+    "Free-range Eggs 12-pack": 2.5,
+    "Greek Yogurt 500g": 3.0,
+    "Almond Butter 250g": 4.0,
+    "Spinach 250g": 1.2
+  }
+}

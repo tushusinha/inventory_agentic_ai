@@ -1,0 +1,541 @@
+date,product,units_sold
+2025-07-08,Organic Milk 1L,6
+2025-07-08,Whole Wheat Bread,2
+2025-07-08,Free-range Eggs 12-pack,8
+2025-07-08,Greek Yogurt 500g,4
+2025-07-08,Almond Butter 250g,3
+2025-07-08,Spinach 250g,2
+2025-07-09,Organic Milk 1L,4
+2025-07-09,Whole Wheat Bread,5
+2025-07-09,Free-range Eggs 12-pack,10
+2025-07-09,Greek Yogurt 500g,5
+2025-07-09,Almond Butter 250g,4
+2025-07-09,Spinach 250g,4
+2025-07-10,Organic Milk 1L,6
+2025-07-10,Whole Wheat Bread,5
+2025-07-10,Free-range Eggs 12-pack,8
+2025-07-10,Greek Yogurt 500g,6
+2025-07-10,Almond Butter 250g,4
+2025-07-10,Spinach 250g,1
+2025-07-11,Organic Milk 1L,7
+2025-07-11,Whole Wheat Bread,2
+2025-07-11,Free-range Eggs 12-pack,7
+2025-07-11,Greek Yogurt 500g,3
+2025-07-11,Almond Butter 250g,1
+2025-07-11,Spinach 250g,2
+2025-07-12,Organic Milk 1L,5
+2025-07-12,Whole Wheat Bread,4
+2025-07-12,Free-range Eggs 12-pack,10
+2025-07-12,Greek Yogurt 500g,5
+2025-07-12,Almond Butter 250g,1
+2025-07-12,Spinach 250g,3
+2025-07-13,Organic Milk 1L,7
+2025-07-13,Whole Wheat Bread,3
+2025-07-13,Free-range Eggs 12-pack,8
+2025-07-13,Greek Yogurt 500g,5
+2025-07-13,Almond Butter 250g,3
+2025-07-13,Spinach 250g,2
+2025-07-14,Organic Milk 1L,5
+2025-07-14,Whole Wheat Bread,5
+2025-07-14,Free-range Eggs 12-pack,8
+2025-07-14,Greek Yogurt 500g,4
+2025-07-14,Almond Butter 250g,2
+2025-07-14,Spinach 250g,1
+2025-07-15,Organic Milk 1L,7
+2025-07-15,Whole Wheat Bread,4
+2025-07-15,Free-range Eggs 12-pack,9
+2025-07-15,Greek Yogurt 500g,3
+2025-07-15,Almond Butter 250g,3
+2025-07-15,Spinach 250g,1
+2025-07-16,Organic Milk 1L,5
+2025-07-16,Whole Wheat Bread,5
+2025-07-16,Free-range Eggs 12-pack,8
+2025-07-16,Greek Yogurt 500g,4
+2025-07-16,Almond Butter 250g,1
+2025-07-16,Spinach 250g,4
+2025-07-17,Organic Milk 1L,6
+2025-07-17,Whole Wheat Bread,3
+2025-07-17,Free-range Eggs 12-pack,9
+2025-07-17,Greek Yogurt 500g,4
+2025-07-17,Almond Butter 250g,1
+2025-07-17,Spinach 250g,4
+2025-07-18,Organic Milk 1L,7
+2025-07-18,Whole Wheat Bread,5
+2025-07-18,Free-range Eggs 12-pack,9
+2025-07-18,Greek Yogurt 500g,4
+2025-07-18,Almond Butter 250g,1
+2025-07-18,Spinach 250g,1
+2025-07-19,Organic Milk 1L,6
+2025-07-19,Whole Wheat Bread,3
+2025-07-19,Free-range Eggs 12-pack,10
+2025-07-19,Greek Yogurt 500g,3
+2025-07-19,Almond Butter 250g,1
+2025-07-19,Spinach 250g,4
+2025-07-20,Organic Milk 1L,7
+2025-07-20,Whole Wheat Bread,5
+2025-07-20,Free-range Eggs 12-pack,9
+2025-07-20,Greek Yogurt 500g,3
+2025-07-20,Almond Butter 250g,2
+2025-07-20,Spinach 250g,1
+2025-07-21,Organic Milk 1L,6
+2025-07-21,Whole Wheat Bread,5
+2025-07-21,Free-range Eggs 12-pack,7
+2025-07-21,Greek Yogurt 500g,4
+2025-07-21,Almond Butter 250g,3
+2025-07-21,Spinach 250g,3
+2025-07-22,Organic Milk 1L,7
+2025-07-22,Whole Wheat Bread,5
+2025-07-22,Free-range Eggs 12-pack,9
+2025-07-22,Greek Yogurt 500g,6
+2025-07-22,Almond Butter 250g,4
+2025-07-22,Spinach 250g,2
+2025-07-23,Organic Milk 1L,6
+2025-07-23,Whole Wheat Bread,5
+2025-07-23,Free-range Eggs 12-pack,9
+2025-07-23,Greek Yogurt 500g,3
+2025-07-23,Almond Butter 250g,1
+2025-07-23,Spinach 250g,2
+2025-07-24,Organic Milk 1L,4
+2025-07-24,Whole Wheat Bread,4
+2025-07-24,Free-range Eggs 12-pack,10
+2025-07-24,Greek Yogurt 500g,4
+2025-07-24,Almond Butter 250g,2
+2025-07-24,Spinach 250g,1
+2025-07-25,Organic Milk 1L,6
+2025-07-25,Whole Wheat Bread,2
+2025-07-25,Free-range Eggs 12-pack,7
+2025-07-25,Greek Yogurt 500g,3
+2025-07-25,Almond Butter 250g,4
+2025-07-25,Spinach 250g,4
+2025-07-26,Organic Milk 1L,4
+2025-07-26,Whole Wheat Bread,2
+2025-07-26,Free-range Eggs 12-pack,10
+2025-07-26,Greek Yogurt 500g,5
+2025-07-26,Almond Butter 250g,1
+2025-07-26,Spinach 250g,3
+2025-07-27,Organic Milk 1L,7
+2025-07-27,Whole Wheat Bread,2
+2025-07-27,Free-range Eggs 12-pack,7
+2025-07-27,Greek Yogurt 500g,4
+2025-07-27,Almond Butter 250g,4
+2025-07-27,Spinach 250g,3
+2025-07-28,Organic Milk 1L,6
+2025-07-28,Whole Wheat Bread,3
+2025-07-28,Free-range Eggs 12-pack,9
+2025-07-28,Greek Yogurt 500g,4
+2025-07-28,Almond Butter 250g,1
+2025-07-28,Spinach 250g,1
+2025-07-29,Organic Milk 1L,7
+2025-07-29,Whole Wheat Bread,2
+2025-07-29,Free-range Eggs 12-pack,10
+2025-07-29,Greek Yogurt 500g,4
+2025-07-29,Almond Butter 250g,3
+2025-07-29,Spinach 250g,4
+2025-07-30,Organic Milk 1L,7
+2025-07-30,Whole Wheat Bread,4
+2025-07-30,Free-range Eggs 12-pack,9
+2025-07-30,Greek Yogurt 500g,3
+2025-07-30,Almond Butter 250g,1
+2025-07-30,Spinach 250g,1
+2025-07-31,Organic Milk 1L,4
+2025-07-31,Whole Wheat Bread,4
+2025-07-31,Free-range Eggs 12-pack,7
+2025-07-31,Greek Yogurt 500g,6
+2025-07-31,Almond Butter 250g,2
+2025-07-31,Spinach 250g,1
+2025-08-01,Organic Milk 1L,4
+2025-08-01,Whole Wheat Bread,2
+2025-08-01,Free-range Eggs 12-pack,10
+2025-08-01,Greek Yogurt 500g,5
+2025-08-01,Almond Butter 250g,3
+2025-08-01,Spinach 250g,4
+2025-08-02,Organic Milk 1L,5
+2025-08-02,Whole Wheat Bread,5
+2025-08-02,Free-range Eggs 12-pack,7
+2025-08-02,Greek Yogurt 500g,6
+2025-08-02,Almond Butter 250g,2
+2025-08-02,Spinach 250g,2
+2025-08-03,Organic Milk 1L,7
+2025-08-03,Whole Wheat Bread,5
+2025-08-03,Free-range Eggs 12-pack,8
+2025-08-03,Greek Yogurt 500g,5
+2025-08-03,Almond Butter 250g,4
+2025-08-03,Spinach 250g,3
+2025-08-04,Organic Milk 1L,5
+2025-08-04,Whole Wheat Bread,4
+2025-08-04,Free-range Eggs 12-pack,10
+2025-08-04,Greek Yogurt 500g,3
+2025-08-04,Almond Butter 250g,3
+2025-08-04,Spinach 250g,3
+2025-08-05,Organic Milk 1L,4
+2025-08-05,Whole Wheat Bread,4
+2025-08-05,Free-range Eggs 12-pack,10
+2025-08-05,Greek Yogurt 500g,6
+2025-08-05,Almond Butter 250g,2
+2025-08-05,Spinach 250g,4
+2025-08-06,Organic Milk 1L,5
+2025-08-06,Whole Wheat Bread,4
+2025-08-06,Free-range Eggs 12-pack,9
+2025-08-06,Greek Yogurt 500g,3
+2025-08-06,Almond Butter 250g,4
+2025-08-06,Spinach 250g,1
+2025-08-07,Organic Milk 1L,4
+2025-08-07,Whole Wheat Bread,5
+2025-08-07,Free-range Eggs 12-pack,8
+2025-08-07,Greek Yogurt 500g,6
+2025-08-07,Almond Butter 250g,3
+2025-08-07,Spinach 250g,2
+2025-08-08,Organic Milk 1L,5
+2025-08-08,Whole Wheat Bread,3
+2025-08-08,Free-range Eggs 12-pack,7
+2025-08-08,Greek Yogurt 500g,6
+2025-08-08,Almond Butter 250g,3
+2025-08-08,Spinach 250g,3
+2025-08-09,Organic Milk 1L,7
+2025-08-09,Whole Wheat Bread,2
+2025-08-09,Free-range Eggs 12-pack,7
+2025-08-09,Greek Yogurt 500g,6
+2025-08-09,Almond Butter 250g,1
+2025-08-09,Spinach 250g,4
+2025-08-10,Organic Milk 1L,7
+2025-08-10,Whole Wheat Bread,2
+2025-08-10,Free-range Eggs 12-pack,8
+2025-08-10,Greek Yogurt 500g,6
+2025-08-10,Almond Butter 250g,2
+2025-08-10,Spinach 250g,3
+2025-08-11,Organic Milk 1L,6
+2025-08-11,Whole Wheat Bread,4
+2025-08-11,Free-range Eggs 12-pack,7
+2025-08-11,Greek Yogurt 500g,6
+2025-08-11,Almond Butter 250g,1
+2025-08-11,Spinach 250g,2
+2025-08-12,Organic Milk 1L,4
+2025-08-12,Whole Wheat Bread,2
+2025-08-12,Free-range Eggs 12-pack,10
+2025-08-12,Greek Yogurt 500g,4
+2025-08-12,Almond Butter 250g,4
+2025-08-12,Spinach 250g,1
+2025-08-13,Organic Milk 1L,7
+2025-08-13,Whole Wheat Bread,4
+2025-08-13,Free-range Eggs 12-pack,8
+2025-08-13,Greek Yogurt 500g,6
+2025-08-13,Almond Butter 250g,4
+2025-08-13,Spinach 250g,2
+2025-08-14,Organic Milk 1L,4
+2025-08-14,Whole Wheat Bread,4
+2025-08-14,Free-range Eggs 12-pack,8
+2025-08-14,Greek Yogurt 500g,5
+2025-08-14,Almond Butter 250g,2
+2025-08-14,Spinach 250g,4
+2025-08-15,Organic Milk 1L,6
+2025-08-15,Whole Wheat Bread,5
+2025-08-15,Free-range Eggs 12-pack,9
+2025-08-15,Greek Yogurt 500g,3
+2025-08-15,Almond Butter 250g,2
+2025-08-15,Spinach 250g,3
+2025-08-16,Organic Milk 1L,6
+2025-08-16,Whole Wheat Bread,2
+2025-08-16,Free-range Eggs 12-pack,7
+2025-08-16,Greek Yogurt 500g,4
+2025-08-16,Almond Butter 250g,1
+2025-08-16,Spinach 250g,1
+2025-08-17,Organic Milk 1L,7
+2025-08-17,Whole Wheat Bread,5
+2025-08-17,Free-range Eggs 12-pack,9
+2025-08-17,Greek Yogurt 500g,4
+2025-08-17,Almond Butter 250g,1
+2025-08-17,Spinach 250g,2
+2025-08-18,Organic Milk 1L,7
+2025-08-18,Whole Wheat Bread,2
+2025-08-18,Free-range Eggs 12-pack,10
+2025-08-18,Greek Yogurt 500g,3
+2025-08-18,Almond Butter 250g,4
+2025-08-18,Spinach 250g,4
+2025-08-19,Organic Milk 1L,7
+2025-08-19,Whole Wheat Bread,5
+2025-08-19,Free-range Eggs 12-pack,8
+2025-08-19,Greek Yogurt 500g,5
+2025-08-19,Almond Butter 250g,1
+2025-08-19,Spinach 250g,1
+2025-08-20,Organic Milk 1L,5
+2025-08-20,Whole Wheat Bread,4
+2025-08-20,Free-range Eggs 12-pack,10
+2025-08-20,Greek Yogurt 500g,4
+2025-08-20,Almond Butter 250g,1
+2025-08-20,Spinach 250g,4
+2025-08-21,Organic Milk 1L,7
+2025-08-21,Whole Wheat Bread,3
+2025-08-21,Free-range Eggs 12-pack,10
+2025-08-21,Greek Yogurt 500g,6
+2025-08-21,Almond Butter 250g,2
+2025-08-21,Spinach 250g,2
+2025-08-22,Organic Milk 1L,6
+2025-08-22,Whole Wheat Bread,2
+2025-08-22,Free-range Eggs 12-pack,8
+2025-08-22,Greek Yogurt 500g,6
+2025-08-22,Almond Butter 250g,4
+2025-08-22,Spinach 250g,3
+2025-08-23,Organic Milk 1L,7
+2025-08-23,Whole Wheat Bread,2
+2025-08-23,Free-range Eggs 12-pack,7
+2025-08-23,Greek Yogurt 500g,4
+2025-08-23,Almond Butter 250g,4
+2025-08-23,Spinach 250g,3
+2025-08-24,Organic Milk 1L,4
+2025-08-24,Whole Wheat Bread,3
+2025-08-24,Free-range Eggs 12-pack,8
+2025-08-24,Greek Yogurt 500g,4
+2025-08-24,Almond Butter 250g,4
+2025-08-24,Spinach 250g,3
+2025-08-25,Organic Milk 1L,7
+2025-08-25,Whole Wheat Bread,3
+2025-08-25,Free-range Eggs 12-pack,9
+2025-08-25,Greek Yogurt 500g,4
+2025-08-25,Almond Butter 250g,2
+2025-08-25,Spinach 250g,1
+2025-08-26,Organic Milk 1L,6
+2025-08-26,Whole Wheat Bread,4
+2025-08-26,Free-range Eggs 12-pack,8
+2025-08-26,Greek Yogurt 500g,4
+2025-08-26,Almond Butter 250g,4
+2025-08-26,Spinach 250g,3
+2025-08-27,Organic Milk 1L,7
+2025-08-27,Whole Wheat Bread,4
+2025-08-27,Free-range Eggs 12-pack,8
+2025-08-27,Greek Yogurt 500g,4
+2025-08-27,Almond Butter 250g,3
+2025-08-27,Spinach 250g,3
+2025-08-28,Organic Milk 1L,4
+2025-08-28,Whole Wheat Bread,5
+2025-08-28,Free-range Eggs 12-pack,9
+2025-08-28,Greek Yogurt 500g,3
+2025-08-28,Almond Butter 250g,3
+2025-08-28,Spinach 250g,1
+2025-08-29,Organic Milk 1L,7
+2025-08-29,Whole Wheat Bread,2
+2025-08-29,Free-range Eggs 12-pack,9
+2025-08-29,Greek Yogurt 500g,5
+2025-08-29,Almond Butter 250g,1
+2025-08-29,Spinach 250g,2
+2025-08-30,Organic Milk 1L,6
+2025-08-30,Whole Wheat Bread,3
+2025-08-30,Free-range Eggs 12-pack,8
+2025-08-30,Greek Yogurt 500g,3
+2025-08-30,Almond Butter 250g,1
+2025-08-30,Spinach 250g,1
+2025-08-31,Organic Milk 1L,7
+2025-08-31,Whole Wheat Bread,3
+2025-08-31,Free-range Eggs 12-pack,8
+2025-08-31,Greek Yogurt 500g,5
+2025-08-31,Almond Butter 250g,2
+2025-08-31,Spinach 250g,1
+2025-09-01,Organic Milk 1L,7
+2025-09-01,Whole Wheat Bread,5
+2025-09-01,Free-range Eggs 12-pack,9
+2025-09-01,Greek Yogurt 500g,3
+2025-09-01,Almond Butter 250g,4
+2025-09-01,Spinach 250g,4
+2025-09-02,Organic Milk 1L,5
+2025-09-02,Whole Wheat Bread,5
+2025-09-02,Free-range Eggs 12-pack,8
+2025-09-02,Greek Yogurt 500g,3
+2025-09-02,Almond Butter 250g,3
+2025-09-02,Spinach 250g,1
+2025-09-03,Organic Milk 1L,6
+2025-09-03,Whole Wheat Bread,2
+2025-09-03,Free-range Eggs 12-pack,7
+2025-09-03,Greek Yogurt 500g,3
+2025-09-03,Almond Butter 250g,3
+2025-09-03,Spinach 250g,2
+2025-09-04,Organic Milk 1L,6
+2025-09-04,Whole Wheat Bread,4
+2025-09-04,Free-range Eggs 12-pack,9
+2025-09-04,Greek Yogurt 500g,3
+2025-09-04,Almond Butter 250g,2
+2025-09-04,Spinach 250g,2
+2025-09-05,Organic Milk 1L,7
+2025-09-05,Whole Wheat Bread,5
+2025-09-05,Free-range Eggs 12-pack,9
+2025-09-05,Greek Yogurt 500g,4
+2025-09-05,Almond Butter 250g,4
+2025-09-05,Spinach 250g,4
+2025-09-06,Organic Milk 1L,4
+2025-09-06,Whole Wheat Bread,3
+2025-09-06,Free-range Eggs 12-pack,10
+2025-09-06,Greek Yogurt 500g,4
+2025-09-06,Almond Butter 250g,4
+2025-09-06,Spinach 250g,1
+2025-09-07,Organic Milk 1L,4
+2025-09-07,Whole Wheat Bread,4
+2025-09-07,Free-range Eggs 12-pack,7
+2025-09-07,Greek Yogurt 500g,4
+2025-09-07,Almond Butter 250g,4
+2025-09-07,Spinach 250g,3
+2025-09-08,Organic Milk 1L,7
+2025-09-08,Whole Wheat Bread,2
+2025-09-08,Free-range Eggs 12-pack,10
+2025-09-08,Greek Yogurt 500g,3
+2025-09-08,Almond Butter 250g,3
+2025-09-08,Spinach 250g,4
+2025-09-09,Organic Milk 1L,4
+2025-09-09,Whole Wheat Bread,2
+2025-09-09,Free-range Eggs 12-pack,9
+2025-09-09,Greek Yogurt 500g,4
+2025-09-09,Almond Butter 250g,1
+2025-09-09,Spinach 250g,4
+2025-09-10,Organic Milk 1L,5
+2025-09-10,Whole Wheat Bread,4
+2025-09-10,Free-range Eggs 12-pack,7
+2025-09-10,Greek Yogurt 500g,3
+2025-09-10,Almond Butter 250g,2
+2025-09-10,Spinach 250g,1
+2025-09-11,Organic Milk 1L,7
+2025-09-11,Whole Wheat Bread,3
+2025-09-11,Free-range Eggs 12-pack,8
+2025-09-11,Greek Yogurt 500g,5
+2025-09-11,Almond Butter 250g,3
+2025-09-11,Spinach 250g,1
+2025-09-12,Organic Milk 1L,5
+2025-09-12,Whole Wheat Bread,5
+2025-09-12,Free-range Eggs 12-pack,7
+2025-09-12,Greek Yogurt 500g,6
+2025-09-12,Almond Butter 250g,3
+2025-09-12,Spinach 250g,1
+2025-09-13,Organic Milk 1L,4
+2025-09-13,Whole Wheat Bread,4
+2025-09-13,Free-range Eggs 12-pack,7
+2025-09-13,Greek Yogurt 500g,4
+2025-09-13,Almond Butter 250g,1
+2025-09-13,Spinach 250g,2
+2025-09-14,Organic Milk 1L,5
+2025-09-14,Whole Wheat Bread,2
+2025-09-14,Free-range Eggs 12-pack,8
+2025-09-14,Greek Yogurt 500g,4
+2025-09-14,Almond Butter 250g,2
+2025-09-14,Spinach 250g,2
+2025-09-15,Organic Milk 1L,7
+2025-09-15,Whole Wheat Bread,2
+2025-09-15,Free-range Eggs 12-pack,10
+2025-09-15,Greek Yogurt 500g,3
+2025-09-15,Almond Butter 250g,4
+2025-09-15,Spinach 250g,2
+2025-09-16,Organic Milk 1L,6
+2025-09-16,Whole Wheat Bread,4
+2025-09-16,Free-range Eggs 12-pack,7
+2025-09-16,Greek Yogurt 500g,3
+2025-09-16,Almond Butter 250g,4
+2025-09-16,Spinach 250g,3
+2025-09-17,Organic Milk 1L,6
+2025-09-17,Whole Wheat Bread,5
+2025-09-17,Free-range Eggs 12-pack,9
+2025-09-17,Greek Yogurt 500g,5
+2025-09-17,Almond Butter 250g,3
+2025-09-17,Spinach 250g,2
+2025-09-18,Organic Milk 1L,6
+2025-09-18,Whole Wheat Bread,3
+2025-09-18,Free-range Eggs 12-pack,7
+2025-09-18,Greek Yogurt 500g,6
+2025-09-18,Almond Butter 250g,1
+2025-09-18,Spinach 250g,2
+2025-09-19,Organic Milk 1L,5
+2025-09-19,Whole Wheat Bread,3
+2025-09-19,Free-range Eggs 12-pack,9
+2025-09-19,Greek Yogurt 500g,5
+2025-09-19,Almond Butter 250g,3
+2025-09-19,Spinach 250g,4
+2025-09-20,Organic Milk 1L,4
+2025-09-20,Whole Wheat Bread,3
+2025-09-20,Free-range Eggs 12-pack,9
+2025-09-20,Greek Yogurt 500g,5
+2025-09-20,Almond Butter 250g,2
+2025-09-20,Spinach 250g,2
+2025-09-21,Organic Milk 1L,6
+2025-09-21,Whole Wheat Bread,2
+2025-09-21,Free-range Eggs 12-pack,8
+2025-09-21,Greek Yogurt 500g,4
+2025-09-21,Almond Butter 250g,4
+2025-09-21,Spinach 250g,2
+2025-09-22,Organic Milk 1L,5
+2025-09-22,Whole Wheat Bread,4
+2025-09-22,Free-range Eggs 12-pack,10
+2025-09-22,Greek Yogurt 500g,4
+2025-09-22,Almond Butter 250g,4
+2025-09-22,Spinach 250g,4
+2025-09-23,Organic Milk 1L,4
+2025-09-23,Whole Wheat Bread,2
+2025-09-23,Free-range Eggs 12-pack,9
+2025-09-23,Greek Yogurt 500g,3
+2025-09-23,Almond Butter 250g,2
+2025-09-23,Spinach 250g,3
+2025-09-24,Organic Milk 1L,4
+2025-09-24,Whole Wheat Bread,3
+2025-09-24,Free-range Eggs 12-pack,8
+2025-09-24,Greek Yogurt 500g,3
+2025-09-24,Almond Butter 250g,1
+2025-09-24,Spinach 250g,2
+2025-09-25,Organic Milk 1L,4
+2025-09-25,Whole Wheat Bread,2
+2025-09-25,Free-range Eggs 12-pack,7
+2025-09-25,Greek Yogurt 500g,3
+2025-09-25,Almond Butter 250g,2
+2025-09-25,Spinach 250g,3
+2025-09-26,Organic Milk 1L,7
+2025-09-26,Whole Wheat Bread,2
+2025-09-26,Free-range Eggs 12-pack,8
+2025-09-26,Greek Yogurt 500g,5
+2025-09-26,Almond Butter 250g,1
+2025-09-26,Spinach 250g,1
+2025-09-27,Organic Milk 1L,4
+2025-09-27,Whole Wheat Bread,3
+2025-09-27,Free-range Eggs 12-pack,10
+2025-09-27,Greek Yogurt 500g,6
+2025-09-27,Almond Butter 250g,1
+2025-09-27,Spinach 250g,3
+2025-09-28,Organic Milk 1L,4
+2025-09-28,Whole Wheat Bread,2
+2025-09-28,Free-range Eggs 12-pack,10
+2025-09-28,Greek Yogurt 500g,5
+2025-09-28,Almond Butter 250g,4
+2025-09-28,Spinach 250g,2
+2025-09-29,Organic Milk 1L,5
+2025-09-29,Whole Wheat Bread,2
+2025-09-29,Free-range Eggs 12-pack,7
+2025-09-29,Greek Yogurt 500g,4
+2025-09-29,Almond Butter 250g,3
+2025-09-29,Spinach 250g,4
+2025-09-30,Organic Milk 1L,5
+2025-09-30,Whole Wheat Bread,3
+2025-09-30,Free-range Eggs 12-pack,7
+2025-09-30,Greek Yogurt 500g,6
+2025-09-30,Almond Butter 250g,4
+2025-09-30,Spinach 250g,4
+2025-10-01,Organic Milk 1L,7
+2025-10-01,Whole Wheat Bread,5
+2025-10-01,Free-range Eggs 12-pack,9
+2025-10-01,Greek Yogurt 500g,6
+2025-10-01,Almond Butter 250g,1
+2025-10-01,Spinach 250g,4
+2025-10-02,Organic Milk 1L,4
+2025-10-02,Whole Wheat Bread,4
+2025-10-02,Free-range Eggs 12-pack,8
+2025-10-02,Greek Yogurt 500g,5
+2025-10-02,Almond Butter 250g,2
+2025-10-02,Spinach 250g,4
+2025-10-03,Organic Milk 1L,5
+2025-10-03,Whole Wheat Bread,5
+2025-10-03,Free-range Eggs 12-pack,9
+2025-10-03,Greek Yogurt 500g,3
+2025-10-03,Almond Butter 250g,3
+2025-10-03,Spinach 250g,4
+2025-10-04,Organic Milk 1L,6
+2025-10-04,Whole Wheat Bread,3
+2025-10-04,Free-range Eggs 12-pack,10
+2025-10-04,Greek Yogurt 500g,4
+2025-10-04,Almond Butter 250g,4
+2025-10-04,Spinach 250g,2
+2025-10-05,Organic Milk 1L,6
+2025-10-05,Whole Wheat Bread,5
+2025-10-05,Free-range Eggs 12-pack,9
+2025-10-05,Greek Yogurt 500g,4
+2025-10-05,Almond Butter 250g,2
+2025-10-05,Spinach 250g,1

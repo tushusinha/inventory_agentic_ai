@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+orders/orders_log.csv
+logs/
+*.log
+*.jsonl
